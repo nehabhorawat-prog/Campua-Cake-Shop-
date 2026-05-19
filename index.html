@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cake Shop</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#fff8f5;
+        }
+
+        /* Header */
+        header{
+            background:#ff69b4;
+            color:white;
+            padding:20px;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#ffe4ec;
+        }
+
+        /* Hero Section */
+        .hero{
+            height:80vh;
+            background:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587')
+            no-repeat center center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero-content{
+            background:rgba(0,0,0,0.5);
+            padding:40px;
+            border-radius:10px;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 25px;
+            background:#ff69b4;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            font-size:18px;
+        }
+
+        .btn:hover{
+            background:#ff1493;
+        }
+
+        /* About */
+        .about{
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        .about h2{
+            margin-bottom:20px;
+            color:#ff1493;
+        }
+
+        .about p{
+            width:70%;
+            margin:auto;
+            line-height:1.8;
+            color:#555;
+        }
+
+        /* Cake Section */
+        .cakes{
+            padding:60px 20px;
+            background:#fff0f5;
+        }
+
+        .cakes h2{
+            text-align:center;
+            margin-bottom:40px;
+            color:#ff1493;
+        }
+
+        .cake-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .cake-card{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .cake-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .cake-card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .cake-card h3{
+            padding:15px;
+            color:#ff1493;
+        }
+
+        .cake-card p{
+            padding:0 15px 20px;
+            color:#666;
+        }
+
+        /* Footer */
+        footer{
+            background:#ff69b4;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">Saloni Cake Shop</div>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="cakewp.html">Cakes</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Delicious Cakes for Every Occasion</h1>
+            <p>Freshly baked cakes made with love & sweetness.</p>
+            <a href="#" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+        <h2>About Our Shop</h2>
+        <p>
+            Welcome to Sweet Cake Shop! We create beautiful and tasty cakes
+            for birthdays, weddings, anniversaries, and all special moments.
+            Our cakes are freshly baked using premium ingredients.
+        </p>
+    </section>
+
+    <!-- Cakes -->
+    <section class="cakes">
+        <h2>Our Popular Cakes</h2>
+
+        <div class="cake-grid">
+
+            <div class="cake-card">
+                <img src="cake.jpg" alt="Chocolate Cake">
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate flavor with creamy frosting.</p>
+            </div>
+
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb" alt="Strawberry Cake">
+                <h3>Strawberry Cake</h3>
+                <p>Fresh strawberry cake topped with cream.</p>
+            </div>
+
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e" alt="Vanilla Cake">
+                <h3>Vanilla Cake</h3>
+                <p>Soft vanilla sponge with delicious icing.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sweet Cake Shop | All Rights Reserved</p>
+		
+		<!-- master.html -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Master Page</title>
+</head>
+
+<body>
+
+    <!-- MENU BAR -->
+
+    <a href="master.html">Home</a>
+
+    <!-- HYPERLINK TO cakewp.html -->
+
+    <a href="cakewp.html">Cakes</a>
+
+    <a href="#">Contact</a>
+
+</body>
+</html>
+    </footer>
+
+</body>
+</html>

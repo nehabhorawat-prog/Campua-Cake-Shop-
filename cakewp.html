@@ -1,0 +1,410 @@
+<!-- =========================
+FILE 1 : index.html
+(Main Page)
+========================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Cake Shop</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#fff8f5;
+        }
+
+        header{
+            background:#ff69b4;
+            padding:20px;
+        }
+
+        .navbar{
+            width:90%;
+            margin:auto;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:30px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+        }
+
+        .hero{
+            height:80vh;
+            background:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587')
+            no-repeat center center/cover;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero-content{
+            background:rgba(0,0,0,0.5);
+            padding:40px;
+            border-radius:10px;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            padding:12px 25px;
+            background:#ff1493;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            font-size:18px;
+        }
+
+        .cakes{
+            padding:60px 20px;
+            background:#fff0f5;
+        }
+
+        .cakes h2{
+            text-align:center;
+            color:#ff1493;
+            margin-bottom:40px;
+        }
+
+        .cake-grid{
+            width:90%;
+            margin:auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .cake-card{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .cake-card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .cake-card h3{
+            padding:15px;
+            color:#ff1493;
+        }
+
+        .cake-card p{
+            padding:0 15px 15px;
+            color:#666;
+        }
+
+        .cake-card a{
+            display:inline-block;
+            margin-bottom:20px;
+            padding:10px 20px;
+            background:#ff69b4;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        footer{
+            background:#ff69b4;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">Sweet Cake Shop</div>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+
+                    <!-- Cake Page Link -->
+                    <li><a href="cakes.html">Cakes</a></li>
+
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Sweet Cake Shop</h1>
+            <a href="cakes.html" class="btn">View Cakes</a>
+        </div>
+    </section>
+
+    <!-- Cake Section -->
+
+    <section class="cakes">
+
+        <h2>Popular Cakes</h2>
+
+        <div class="cake-grid">
+
+            <div class="cake-card">
+                <img src="cake.jpg">
+                <h3>Chocolate Cake</h3>
+                <p>Delicious chocolate cream cake.</p>
+
+                <!-- Open Cake Page -->
+                <a href="cakes.html">See Designs</a>
+            </div>
+
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb">
+                <h3>Strawberry Cake</h3>
+                <p>Fresh strawberry flavor cake.</p>
+
+                <a href="cakes.html">See Designs</a>
+            </div>
+
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e">
+                <h3>Vanilla Cake</h3>
+                <p>Soft and creamy vanilla cake.</p>
+
+                <a href="cakes.html">See Designs</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Sweet Cake Shop</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+<!-- =========================
+FILE 2 : cakes.html
+(Cake Design Page)
+========================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cake Designs</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#fff8f5;
+        }
+
+        header{
+            background:#ff69b4;
+            padding:20px;
+            text-align:center;
+            color:white;
+        }
+
+        .title{
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        .title h1{
+            color:#ff1493;
+            margin-bottom:10px;
+        }
+
+        .cake-container{
+            width:90%;
+            margin:auto;
+
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px;
+
+            padding-bottom:50px;
+        }
+
+        .cake-box{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .cake-box img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .cake-box h2{
+            color:#ff1493;
+            padding:15px;
+        }
+
+        .cake-box p{
+            padding:0 15px 20px;
+            color:#555;
+        }
+
+        .back-btn{
+            display:inline-block;
+            margin:20px;
+            padding:10px 20px;
+            background:#ff69b4;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Cake Flavours & Designs</h1>
+    </header>
+
+    <a href="masterpage.html" class="back-btn">← Back To Home</a>
+
+    <section class="title">
+        <h1>Our Special Cakes</h1>
+        <p>Select your favorite cake flavour and design.</p>
+    </section>
+
+    <div class="cake-container">
+
+        <!-- Cake 1 -->
+
+        <div class="cake-box">
+            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729">
+
+            <h2>Chocolate Truffle Cake</h2>
+
+            <p>
+                Rich chocolate cake with dark chocolate cream design.
+            </p>
+        </div>
+
+        <!-- Cake 2 -->
+
+        <div class="cake-box">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3">
+
+            <h2>Red Velvet Cake</h2>
+
+            <p>
+                Beautiful red velvet layered cake with creamy topping.
+            </p>
+        </div>
+
+        <!-- Cake 3 -->
+
+        <div class="cake-box">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777">
+
+            <h2>Strawberry Cake</h2>
+
+            <p>
+                Fresh strawberry cake with fruit decoration design.
+            </p>
+        </div>
+
+        <!-- Cake 4 -->
+
+        <div class="cake-box">
+            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636">
+
+            <h2>Vanilla Cream Cake</h2>
+
+            <p>
+                Soft vanilla sponge cake with elegant white cream design.
+            </p>
+        </div>
+
+        <!-- Cake 5 -->
+
+        <div class="cake-box">
+            <img src="https://images.unsplash.com/photo-1519869325930-281384150729">
+
+            <h2>Black Forest Cake</h2>
+
+            <p>
+                Chocolate sponge cake with cherry and cream decoration.
+            </p>
+        </div>
+
+        <!-- Cake 6 -->
+
+        <div class="cake-box">
+            <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec">
+
+            <h2>Birthday Special Cake</h2>
+
+            <p>
+                Colorful birthday cake with amazing cream flower design.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
